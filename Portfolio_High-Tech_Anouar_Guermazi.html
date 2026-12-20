@@ -81,7 +81,8 @@
     <main class="flex-grow max-w-6xl mx-auto px-6 py-12 space-y-24">
 
         <!-- Hero Section -->
-        <section id="about" class="pt-8 space-y-6">
+        <section id="about" class="pt-8 grid lg:grid-cols-[1fr_340px] gap-12 lg:gap-16 items-center">
+          <div class="space-y-6">
             <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-sky-950/60 border border-sky-500/30 text-sky-400 text-xs font-mono">
                 <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
                 <span>Recherche de Stage de Césure • 2025/2026</span>
@@ -117,6 +118,16 @@
                     Me contacter
                 </a>
             </div>
+          </div>
+
+          <!-- Portrait: 4:5, fades into the page background (CSS mask, so it adapts to any width) -->
+          <div class="relative mx-auto lg:mx-0 w-full max-w-[280px] sm:max-w-[320px] lg:max-w-none order-first lg:order-last">
+              <div class="absolute -inset-10 pointer-events-none" style="background: radial-gradient(closest-side at 50% 45%, rgba(56,189,248,0.16), transparent);" aria-hidden="true"></div>
+              <img src="assets/portrait.webp" alt="Portrait d'Anouar Guermazi" width="960" height="1200"
+                   fetchpriority="high"
+                   class="relative w-full h-auto rounded-3xl"
+                   style="-webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%); mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);">
+          </div>
         </section>
 
         <!-- Academic Background Section -->
